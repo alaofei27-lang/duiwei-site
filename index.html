@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duiwei 对味 — Find games that truly fit your taste</title>
+<meta name="description" content="Duiwei is a game discovery community: a 309-tag taxonomy finer than Steam's powers precise game matching with explained fit and misfit reasons, plus an idea-crowdfunding board for indie developers.">
+<style>
+  :root{--bg:#0b0e17;--card:#141a2e;--line:#26304f;--text:#eef1ff;--muted:#a7b0cf;--accent:#7c5cff;--accent2:#22d3ee;--good:#34d399}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a1e5e 0,transparent 60%),radial-gradient(700px 420px at 0 10%,#0e3a4a 0,transparent 55%),var(--bg);color:var(--text);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px 72px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  .logo{font-size:24px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--accent2)}
+  .badge{border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);font-size:13px}
+  h1{font-size:clamp(32px,6vw,54px);line-height:1.15;margin:34px 0 14px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:18px;max-width:720px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:34px 0}
+  .stat,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .stat b{font-size:28px;display:block}.stat small{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0 34px}
+  h2{margin:40px 0 12px;font-size:26px} h3{margin:0 0 8px;font-size:18px}
+  p{color:var(--muted)} .card p{margin:0}
+  .match{border:1px solid var(--line);border-radius:16px;padding:20px;background:linear-gradient(180deg,#171f3a,#121830)}
+  .pct{font-size:40px;font-weight:800;color:var(--good)}
+  .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:2px 4px 2px 0;font-size:13px;color:var(--muted)}
+  ul{color:var(--muted);padding-left:20px}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding-top:22px;color:var(--muted);font-size:14px}
+  a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Duiwei <span>对味</span></div>
+    <div class="badge">Indie project · Early testing</div>
+  </header>
+
+  <h1>Find games that <span class="grad">truly fit your taste</span>, not just the bestsellers.</h1>
+  <p class="sub">Duiwei ("the right taste") is a game discovery community built for players who can never find a game that really fits. We classify games with a taxonomy far finer than Steam's genres, score every title against your preferences, and explain exactly why it fits — or doesn't.</p>
+  <p class="sub">对味是一个游戏发现社区：用比 Steam 细得多的分类，帮你找到真正对味的游戏，并说清契合与不契合的理由。</p>
+
+  <div class="stats">
+    <div class="stat"><b>194,998</b><small>game titles ingested via Steam's official API (97.4% of a 200,231-title catalogue, 30 Dec 2026)</small></div>
+    <div class="stat"><b>309</b><small>fine-grained tags — e.g. roguelikes split into card, action and strategy sub-types</small></div>
+    <div class="stat"><b>Daily</b><small>incremental sync for new releases, prices and discounts</small></div>
+    <div class="stat"><b>21–91 ms</b><small>measured filter-query latency across the catalogue</small></div>
+  </div>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Precise matching, explained</h3><p>Pick your preferences across genre, mood, session length, difficulty, viewpoint, player count, art style, controls, budget and deal-breakers. Every game gets a match percentage with explicit fit and misfit reasons — no black box.</p></div>
+    <div class="card"><h3>Prices without the guesswork</h3><p>Current price, original price and the lowest price we have observed, labelled on every card and detail page, refreshed by the daily sync.</p></div>
+    <div class="card"><h3>Idea crowdfunding for developers</h3><p>Indie developers post game ideas or playable demos; players vote and comment, so creators get a validation signal before committing to full development. Complete-game uploads are held for review for safety.</p></div>
+    <div class="card"><h3>A community, not just a store</h3><p>Free-form posts with images, short reviews, teammate finding and discussion — with as few required fields as possible.</p></div>
+  </div>
+
+  <h2>What a match looks like</h2>
+  <div class="match">
+    <div class="pct">96% match</div>
+    <p><strong>Example result</strong> for “cozy farming sim · relaxing · 30-minute sessions · under ¥50 · no motion sickness”</p>
+    <span class="tag">Farming sim</span><span class="tag">Relaxing</span><span class="tag">Pixel art</span><span class="tag">Single-player</span><span class="tag">Short sessions</span>
+    <ul>
+      <li><strong>Fits:</strong> genre, mood, art style and budget all match your picks.</li>
+      <li><strong>Watch out:</strong> total playtime is long — great value, but not a weekend finish.</li>
+    </ul>
+  </div>
+
+  <h2>About the project</h2>
+  <p>Duiwei is built and operated by a solo indie developer in China with an AI-assisted workflow. It went live on 26 December 2026 and is currently in early testing. The project is bootstrapped and pre-revenue; the catalogue pipeline runs daily and the taxonomy keeps getting finer.</p>
+
+  <footer>
+    <p>Contact: <a href="mailto:hello@duiwei.is-a.dev">hello@duiwei.is-a.dev</a> · GitHub: <a href="https://github.com/alaofei27-lang">github.com/alaofei27-lang</a></p>
+    <p>Game data via Steam's official API. Duiwei is an independent project and is not affiliated with Valve or Steam.</p>
+  </footer>
+</div>
+</body>
+</html>
